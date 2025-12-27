@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo tường điện tử lớp 12A3</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;}
+        body {margin: 0;
+            background: #eef1f5;
+            line-height: 1.6;}
+        header {background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;}
+        header h1 {margin: 0;
+            font-size: 36px;}
+        header p {font-size: 18px;
+            margin-top: 10px;}
+        nav {background-color: #1e3c72;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;}
+        nav a {color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: 600;}
+        nav a:hover {background-color: #16325c;}
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+        .section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);}
+        .section h2 {color: #1e3c72;
+            border-left: 6px solid #2a5298;
+            padding-left: 10px;}
+        .articles {display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 15px;}
+        .article {background: #f9fafc;
+            padding: 15px;
+            border-radius: 8px;
+            transition: transform 0.3s;}
+        .article:hover {transform: translateY(-5px);}
+        form {display: grid;
+            gap: 15px;
+            max-width: 500px;}
+        input, textarea {padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 15px;}
+        button {padding: 12px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;}
+        button:hover {background: #1e3c72;}
+        footer {background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;}
+    .gallery {display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;}
+
+    .gallery .item {background: #dbe3f0;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;}
+
+    .gallery .item img {width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;}
+
+    .gallery .item p {margin-top: 10px;
+    font-size: 15px;
+  color: #333;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BÁO TƯỜNG ĐIỆN TỬ LỚP 12A3</h1>
+    <p>Chủ đề: Dấu ấn tuổi 18 – Trưởng thành và khát vọng</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#baiviet">Bài viết</a>
+    <a href="#hinhanh">Góc ảnh</a>
+    <a href="#amnhac">Âm nhạc</a>
+    <a href="#binhluan">Bình luận</a>
+</nav>
+
+<div class="container">
+
+    <section class="section" id="gioithieu">
+        <h2>Giới thiệu</h2>
+        <p>Báo tường điện tử lớp 12A3 được xây dựng nhằm ghi lại những kỷ niệm đáng nhớ của năm học cuối cấp, đồng thời thể hiện suy nghĩ, ước mơ và hoài bão của học sinh trước ngưỡng cửa trưởng thành.</p>
+    </section>
+
+    <section class="section" id="baiviet">
+        <h2>Bài viết nổi bật</h2>
+        <div class="articles">
+            <div class="article">
+                <h3>Năm cuối cấp – Những ngày không quên</h3>
+                <p>Khoảng thời gian cuối cùng dưới mái trường phổ thông luôn chứa đựng nhiều cảm xúc, từ áp lực học tập đến tình bạn thiêng liêng.</p>
+            </div>
+            <div class="article">
+                <h3>Tuổi 18 và ước mơ tương lai</h3>
+                <p>Tuổi 18 đánh dấu bước ngoặt lớn, nơi mỗi chúng em bắt đầu tự chịu trách nhiệm cho lựa chọn của bản thân.</p>
+            </div>
+            <div class="article">
+                <h3>Lời tri ân thầy cô</h3>
+                <p>Thầy cô không chỉ truyền đạt kiến thức mà còn dạy chúng em cách làm người và sống có trách nhiệm.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="hinhanh">
+        <h2>Góc ảnh kỷ niệm</h2>
+        <div class="gallery">
+            <div class="item">
+                <img src="https://github.com/nguyentuan19052008-a11y/-nh-l-p-h-c/blob/main/lop-hoc.jpg?raw=true">
+                <p>Ảnh lớp học</p>
+            </div> 
+            <div class="item">
+                <img src="https://raw.githubusercontent.com/nguyentuan19052008-a11y/-nh-ngo-i-kh-a/0865a62febf1e3185b110cac24797e4d90387bad/ngoai-khoa.jpg">
+                <p>Hoạt động ngoại khóa</p>
+            </div>
+            <div class="item">    
+                <img src="https://github.com/nguyentuan19052008-a11y/-nh-k-y-u/blob/main/ky-yeu.jpg?raw=true">
+                <p>Kỷ yếu</p>
+            </div>
+            <div class="item">
+                <img src="https://github.com/nguyentuan19052008-a11y/-nh-k-y-u/blob/main/le-truong-thanh.jpg?raw=true">
+                <p>Lễ trưởng thành</p>  
+            </div>    
+        </div>
+
+    </section>
+
+    <section class="section" id="amnhac">
+        <h2>Góc âm nhạc – video</h2>
+        <p>Những ca khúc về tuổi học trò, tình bạn và mái trường thân yêu được chia sẻ để lưu giữ cảm xúc đẹp của năm cuối cấp.</p>
+        <iframe controls width="350"
+         src="https://drive.google.com/uc?export=view&id=1BTqZx7p6sAYHFFwgBpZIV0oXuxrIk_CO">
+        </iframe>   
+        <iframe controls width="350"
+         src="https://drive.google.com/file/d/1R605SC0tfMhCLTmNip9gXV6MUmbgTRXL/view?usp=drive_link" type="video/mp4">
+        </iframe>
+    </section>
+
+    <section class="section" id="binhluan">
+        <h2>Góc bình luận</h2>
+        <form>
+            <input type="text" placeholder="Họ và tên">
+            <textarea rows="4" placeholder="Chia sẻ cảm nghĩ của bạn..."></textarea>
+            <button type="submit">Gửi bình luận</button>
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    <p>Nhóm thực hiện: Nhóm 3 – Lớp 12A3</p>
+    <p>Email liên hệ: lop12a3@truonghoc.edu.vn</p>
+    <p>Cập nhật lần cuối: 22/12/2025</p>
+</footer>
+
+</body>
+</html>
+
+
